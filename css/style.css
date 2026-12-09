@@ -1,0 +1,210 @@
+
+
+/* REMISE A ZERO */
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* COULEURS */
+:root {
+    --bleu: #1B7EBE;
+    --bleu-fonce: #135B8B;
+    --encre: #16233A;
+    --fond: #F4F8FC;
+}
+
+/* STYLE GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--encre);
+    background-color: var(--fond);
+}
+
+h1, h2 {
+    color: var(--bleu);
+}
+
+h1 {
+    font-size: 36px;
+}
+
+/* MENU */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--encre);
+    padding: 24px;
+}
+
+header h1 {
+    color: #FFFFFF;
+    font-size: 32px;
+}
+
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #65B9F0;
+}
+
+/* CONTENU PRINCIPAL */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* BLOC D'ACCUEIL */
+.accueil {
+    background-color: var(--encre);
+    color: #FFFFFF;
+    padding: 50px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.accueil h2 {
+    color: #FFFFFF;
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.accueil p {
+    margin-bottom: 24px;
+}
+
+/* BOUTONS */
+.liens {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: var(--bleu);
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.bouton:hover {
+    background-color: var(--bleu-fonce);
+}
+
+.secondaire {
+    background-color: #FFFFFF;
+    color: var(--encre);
+}
+
+/* RECTANGLES */
+.carte {
+    background-color: #FFFFFF;
+    border: 2px solid #D5E3F0;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.carte h2 {
+    margin-bottom: 20px;
+}
+
+/* PRESENTATION */
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentation img {
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* GRILLE DES COMPETENCES */
+.projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.projet {
+    background-color: var(--fond);
+    border: 2px solid #D5E3F0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 0;
+}
+
+.projet h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+/* FORMULAIRE */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+button {
+    background-color: var(--bleu);
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 18px;
+    align-self: flex-end;
+}
+
+button:hover {
+    background-color: var(--bleu-fonce);
+}
+
+/* PIED DE PAGE */
+footer {
+    background-color: var(--encre);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .presentation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .projets {
+        grid-template-columns: 1fr;
+    }
+
+    .accueil {
+        padding: 24px;
+    }
+}
